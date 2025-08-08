@@ -1,0 +1,10 @@
+{"id": null, "input": "The [MASK] is a type of animal.", "target": "dog", "raw_output": "animal", "parsed_output": "animal", "latency_sec": 2.209457, "em": 0.0, "f1": 0.0, "acc": 0.0}
+{"id": null, "input": "A [MASK] is used for cooking.", "target": "pan", "raw_output": "pan", "parsed_output": "pan", "latency_sec": 0.691431, "em": 1.0, "f1": 1.0, "acc": 1.0}
+{"id": null, "input": "The [MASK] is a fruit.", "target": "apple", "raw_output": "fruit", "parsed_output": "fruit", "latency_sec": 1.502647, "em": 0.0, "f1": 0.0, "acc": 0.0}
+{"id": null, "input": "A [MASK] is a vehicle.", "target": "car", "raw_output": "vehicle", "parsed_output": "vehicle", "latency_sec": 1.375358, "em": 0.0, "f1": 0.0, "acc": 0.0}
+{"id": null, "input": "The [MASK] is a color.", "target": "red", "raw_output": "color", "parsed_output": "color", "latency_sec": 1.478207, "em": 0.0, "f1": 0.0, "acc": 0.0}
+{"id": null, "input": "A [MASK] is a tool.", "target": "hammer", "raw_output": "tool", "parsed_output": "tool", "latency_sec": 1.414289, "em": 0.0, "f1": 0.0, "acc": 0.0}
+{"id": null, "input": "The [MASK] is a profession.", "target": "doctor", "raw_output": "profession", "parsed_output": "profession", "latency_sec": 1.419047, "em": 0.0, "f1": 0.0, "acc": 0.0}
+{"id": null, "input": "A [MASK] is a building.", "target": "house", "raw_output": "building", "parsed_output": "building", "latency_sec": 1.3607, "em": 0.0, "f1": 0.0, "acc": 0.0}
+{"id": null, "input": "The [MASK] is a season.", "target": "summer", "raw_output": "following", "parsed_output": "following", "latency_sec": 1.35819, "em": 0.0, "f1": 0.0, "acc": 0.0}
+{"id": null, "input": "A [MASK] is a sport.", "target": "football", "raw_output": "sport", "parsed_output": "sport", "latency_sec": 1.337798, "em": 0.0, "f1": 0.0, "acc": 0.0}

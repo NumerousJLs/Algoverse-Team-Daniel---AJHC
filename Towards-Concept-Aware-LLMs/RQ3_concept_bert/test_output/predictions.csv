@@ -1,0 +1,11 @@
+em,id,input,latency_sec,parsed_output,raw_output,target
+1.0,,The [MASK] is a type of animal.,2e-06,dog,dog,dog
+1.0,,A [MASK] is used for cooking.,1e-06,pan,pan,pan
+1.0,,The [MASK] is a fruit.,1e-06,apple,apple,apple
+1.0,,A [MASK] is a vehicle.,1e-06,car,car,car
+1.0,,The [MASK] is a color.,0.0,red,red,red
+1.0,,A [MASK] is a tool.,1e-06,hammer,hammer,hammer
+1.0,,The [MASK] is a profession.,1e-06,doctor,doctor,doctor
+1.0,,A [MASK] is a building.,1e-06,house,house,house
+1.0,,The [MASK] is a season.,1e-06,summer,summer,summer
+1.0,,A [MASK] is a sport.,1e-06,football,football,football

@@ -1,0 +1,11 @@
+acc,em,f1,id,input,latency_sec,parsed_output,raw_output,target
+0.0,0.0,0.0,,The [MASK] is a type of animal.,0.850173,error: too many values to unpack (expected 3),error: too many values to unpack (expected 3),dog
+0.0,0.0,0.0,,A [MASK] is used for cooking.,0.070417,error: too many values to unpack (expected 3),error: too many values to unpack (expected 3),pan
+0.0,0.0,0.0,,The [MASK] is a fruit.,0.058641,error: too many values to unpack (expected 3),error: too many values to unpack (expected 3),apple
+0.0,0.0,0.0,,A [MASK] is a vehicle.,0.056779,error: too many values to unpack (expected 3),error: too many values to unpack (expected 3),car
+0.0,0.0,0.0,,The [MASK] is a color.,0.058303,error: too many values to unpack (expected 3),error: too many values to unpack (expected 3),red
+0.0,0.0,0.0,,A [MASK] is a tool.,0.057637,error: too many values to unpack (expected 3),error: too many values to unpack (expected 3),hammer
+0.0,0.0,0.0,,The [MASK] is a profession.,0.067931,error: too many values to unpack (expected 3),error: too many values to unpack (expected 3),doctor
+0.0,0.0,0.0,,A [MASK] is a building.,0.062941,error: too many values to unpack (expected 3),error: too many values to unpack (expected 3),house
+0.0,0.0,0.0,,The [MASK] is a season.,0.059721,error: too many values to unpack (expected 3),error: too many values to unpack (expected 3),summer
+0.0,0.0,0.0,,A [MASK] is a sport.,0.063326,error: too many values to unpack (expected 3),error: too many values to unpack (expected 3),football

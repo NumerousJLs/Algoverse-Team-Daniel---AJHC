@@ -1,0 +1,11 @@
+acc,em,f1,id,input,latency_sec,parsed_output,raw_output,target
+0.0,0.0,0.0,,The [MASK] is a type of animal.,2.163567,error: '[MASK]' is not in list,error: '[MASK]' is not in list,dog
+0.0,0.0,0.0,,A [MASK] is used for cooking.,1.278031,error: '[MASK]' is not in list,error: '[MASK]' is not in list,pan
+0.0,0.0,0.0,,The [MASK] is a fruit.,1.33625,error: '[MASK]' is not in list,error: '[MASK]' is not in list,apple
+0.0,0.0,0.0,,A [MASK] is a vehicle.,1.322094,error: '[MASK]' is not in list,error: '[MASK]' is not in list,car
+0.0,0.0,0.0,,The [MASK] is a color.,1.400261,error: '[MASK]' is not in list,error: '[MASK]' is not in list,red
+0.0,0.0,0.0,,A [MASK] is a tool.,1.340996,error: '[MASK]' is not in list,error: '[MASK]' is not in list,hammer
+0.0,0.0,0.0,,The [MASK] is a profession.,1.259933,error: '[MASK]' is not in list,error: '[MASK]' is not in list,doctor
+0.0,0.0,0.0,,A [MASK] is a building.,1.4064,error: '[MASK]' is not in list,error: '[MASK]' is not in list,house
+0.0,0.0,0.0,,The [MASK] is a season.,1.267656,error: '[MASK]' is not in list,error: '[MASK]' is not in list,summer
+0.0,0.0,0.0,,A [MASK] is a sport.,1.254643,error: '[MASK]' is not in list,error: '[MASK]' is not in list,football

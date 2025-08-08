@@ -1,0 +1,10 @@
+{"id": null, "input": "The [MASK] is a type of animal.", "target": "dog", "raw_output": "The horse is a type of animal.", "parsed_output": "The horse is a type of animal.", "latency_sec": 0.888498, "em": 0.0}
+{"id": null, "input": "A [MASK] is used for cooking.", "target": "pan", "raw_output": "A pan is used for cooking.", "parsed_output": "A pan is used for cooking.", "latency_sec": 0.069786, "em": 0.0}
+{"id": null, "input": "The [MASK] is a fruit.", "target": "apple", "raw_output": "The fruit is a fruit.", "parsed_output": "The fruit is a fruit.", "latency_sec": 0.052658, "em": 0.0}
+{"id": null, "input": "A [MASK] is a vehicle.", "target": "car", "raw_output": "A vehicle is a vehicle.", "parsed_output": "A vehicle is a vehicle.", "latency_sec": 0.054166, "em": 0.0}
+{"id": null, "input": "The [MASK] is a color.", "target": "red", "raw_output": "The result is a color.", "parsed_output": "The result is a color.", "latency_sec": 0.048695, "em": 0.0}
+{"id": null, "input": "A [MASK] is a tool.", "target": "hammer", "raw_output": "A tool is a tool.", "parsed_output": "A tool is a tool.", "latency_sec": 0.048803, "em": 0.0}
+{"id": null, "input": "The [MASK] is a profession.", "target": "doctor", "raw_output": "The following is a profession.", "parsed_output": "The following is a profession.", "latency_sec": 0.050921, "em": 0.0}
+{"id": null, "input": "A [MASK] is a building.", "target": "house", "raw_output": "A building is a building.", "parsed_output": "A building is a building.", "latency_sec": 0.049706, "em": 0.0}
+{"id": null, "input": "The [MASK] is a season.", "target": "summer", "raw_output": "The following is a season.", "parsed_output": "The following is a season.", "latency_sec": 0.050609, "em": 0.0}
+{"id": null, "input": "A [MASK] is a sport.", "target": "football", "raw_output": "A sport is a sport.", "parsed_output": "A sport is a sport.", "latency_sec": 0.049115, "em": 0.0}

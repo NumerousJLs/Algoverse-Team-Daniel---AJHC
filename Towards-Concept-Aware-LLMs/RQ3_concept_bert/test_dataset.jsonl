@@ -1,0 +1,10 @@
+{"input": "The [MASK] is a type of animal.", "target": "dog", "id": "1"}
+{"input": "A [MASK] is used for cooking.", "target": "pan", "id": "2"}
+{"input": "The [MASK] is a fruit.", "target": "apple", "id": "3"}
+{"input": "A [MASK] is a vehicle.", "target": "car", "id": "4"}
+{"input": "The [MASK] is a color.", "target": "red", "id": "5"}
+{"input": "A [MASK] is a tool.", "target": "hammer", "id": "6"}
+{"input": "The [MASK] is a profession.", "target": "doctor", "id": "7"}
+{"input": "A [MASK] is a building.", "target": "house", "id": "8"}
+{"input": "The [MASK] is a season.", "target": "summer", "id": "9"}
+{"input": "A [MASK] is a sport.", "target": "football", "id": "10"}
